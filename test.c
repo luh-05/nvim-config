@@ -1,5 +1,1 @@
-int main(int argc, char *argv[])
-{
-  jsfdkjsh
-  return EXIT_SUCCESS;
-}
+int main(int argc, char *argv[]) { int a return EXIT_SUCCESS; }

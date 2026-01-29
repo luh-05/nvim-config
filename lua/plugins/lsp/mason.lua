@@ -17,6 +17,7 @@ return {
         "eslint",
         "zls",
         "clangd",
+        "tinymist",
       },
     },
     dependencies = {
